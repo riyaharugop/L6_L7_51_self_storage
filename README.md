@@ -1,7 +1,7 @@
 # Software Engineering Labs 6 & 7 – Self Storage
 
 **Student:** Riya Harugop  
-**USN:** 51  
+**SRN:** PES2UG24AM136
 **Repository:** [L6_L7_51_self_storage](https://github.com/riyaharugop/L6_L7_51_self_storage)
 
 ## Overview
