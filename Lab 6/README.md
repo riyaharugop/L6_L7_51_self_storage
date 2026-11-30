@@ -1,19 +1,33 @@
-# L6_L7_51
- — Self Storage
-
-Lab 6: Code and Branch Coverage
+# Lab 6 – Code and Branch Coverage
 
 ## About
 
-A small Python module that works out storage rent by unit size, months, climate control and membership, checks whether access is allowed and reports payment status.
+This lab focuses on testing a Self Storage application using code coverage and branch coverage techniques.
+
+The application includes three functions:
+- `rent_due()` – Calculates additional storage rent.
+- `access_allowed()` – Checks whether access is permitted.
+- `payment_status()` – Determines the customer's payment status.
 
 ## Files
 
 | File | Description |
-|------|-------------|
-| `self_storage.py` | The module under test |
-| `test_self_storage.py` | Starter test file |
+|---|---|
+| `self_storage.py` | Self Storage application |
+| `test_self_storage.py` | Test cases for code and branch coverage |
+| `Code_Coverage_51.png` | Code coverage results |
+| `Branch_Coverage_51.png` | Branch coverage results |
 
-Keep all your Lab 6 work in this `LAB6` folder. Lab 7 will be added to this repo later.
+## Results
 
-Refer to the lab handout for instructions.
+- All 28 test cases passed.
+- Code coverage: **100%**
+- Branch coverage: **100%**
+
+## Tools Used
+
+- Python
+- pytest
+- Coverage.py
+
+Refer to the main repository README for overall project information.
